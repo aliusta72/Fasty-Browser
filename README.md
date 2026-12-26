@@ -1,5 +1,4 @@
-<img width="1024" height="1024" alt="icon" src="https://github.com/user-attachments/assets/6147296c-1553-48fb-ae65-e73e7c1c0b57" />
-
+<p align="center"><img src="app/icon.svg" width="160" alt="Fasty rabbit icon"></p>
 
 # Fasty
 
@@ -9,8 +8,10 @@ A minimal DuckDuckGo-based browser for Windows, built on Electron with a Windows
 
 - First-run setup: light, dark or automatic theme, tabs on or off, language
 - Simple tab bar and address bar, one renderer process per tab
+- Pinned and most visited sites on the start page
+- Unpacked extension loading (limited API support)
 - Search suggestions on the start page
-- Optional experimental memory saving, including sleeping idle tabs
+- Choice of search engine: DuckDuckGo, Google, Bing, Brave, Startpage, Ecosia, Yandex
 - Custom start page with your own background image
 - Hides promotions and AI prompts on search result pages
 - English and Turkish
@@ -26,7 +27,7 @@ Ctrl+T, Ctrl+W, Ctrl+Tab, Ctrl+L, Ctrl+R / F5, Alt+Left / Right, Ctrl +/-/0
 ## Building (Linux)
 
 1. Download `electron-v45.8.2-win32-x64.zip` from the Electron releases and extract it to `win/`.
-2. Rename `win/electron.exe` to `Fasty.exe` and delete `win/resources/default_app.asar`.
+2. Rename `win/electron.exe` to `Fasty.exe`. Delete `default_app.asar`, `dxcompiler.dll`, `dxil.dll`, `vulkan-1.dll` and `vk_swiftshader*`.
 3. Run `makensis fasty.nsi`.
 
 ## Known limitations
