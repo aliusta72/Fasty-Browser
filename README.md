@@ -14,7 +14,6 @@ A minimal DuckDuckGo-based browser for Windows, built on Electron with a Windows
 - Search suggestions on the start page
 - Choice of search engine: DuckDuckGo, Google, Bing, Brave, Startpage, Ecosia, Yandex
 - Custom start page with your own background image
-- Hides promotions and AI prompts on search result pages
 - English and Turkish
 
 ## Shortcuts
