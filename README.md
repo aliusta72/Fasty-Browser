@@ -1,4 +1,5 @@
-<p align="center"><img src="app/icon.svg" width="160" alt="Fasty rabbit icon"></p>
+<img width="1024" height="1024" alt="icon" src="https://github.com/user-attachments/assets/c0e20f5a-4407-489c-a25c-7a2c2685451e" />
+
 
 # Fasty
 
