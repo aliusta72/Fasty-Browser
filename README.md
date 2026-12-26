@@ -1,4 +1,5 @@
-<img width="1024" height="1024" alt="fasty-icon" src="https://github.com/user-attachments/assets/c742bb80-71a1-43cd-9ecf-a37a5ba04a14" />
+<img width="1024" height="1024" alt="icon" src="https://github.com/user-attachments/assets/6147296c-1553-48fb-ae65-e73e7c1c0b57" />
+
 
 # Fasty
 
