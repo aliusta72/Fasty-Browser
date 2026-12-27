@@ -29,9 +29,10 @@ Ctrl+T, Ctrl+W, Ctrl+Tab, Ctrl+L, Ctrl+R / F5, Alt+Left / Right, Ctrl +/-/0
 1. Download `electron-v45.8.2-win32-x64.zip` from the Electron releases and extract it to `win/`.
 2. Rename `win/electron.exe` to `Fasty.exe`. Delete `default_app.asar`, `dxcompiler.dll`, `dxil.dll`, `vulkan-1.dll` and `vk_swiftshader*`.
 3. Run `makensis fasty.nsi`.
+4. Or Wait For A Linux Relase
 
 ## Known limitations
 
 - No automatic updates.
-- No history, bookmarks or extension support.
+- Not full extension support
 - The installer is unsigned, so SmartScreen may warn you.
